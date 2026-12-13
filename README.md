@@ -69,11 +69,9 @@ or maintainability.
 ## Beyond My Main Stack
 
 I enjoy studying programming languages and
-computing systems, particularly Scheme,
-Racket, Lisp, and Smalltalk.
+computing systems, particularly Racket,
+Scheme, Lisp, and Smalltalk.
 
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/gottfried-ryan-costache/)
-
-Most of my professional development work takes place in private, employer-managed repositories. This GitHub profile contains selected personal projects, and technical experiments.
