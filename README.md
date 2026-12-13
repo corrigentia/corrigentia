@@ -1,84 +1,79 @@
-<!-- ## Hi there 👋 -->
+# Full-Stack .NET Developer
 
-<!--
-**corrigentia/corrigentia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I develop web, mobile, and cloud-based applications
+using C#, ASP.NET Core, Angular, Blazor, SQL Server,
+and Microsoft Azure.
 
-Here are some ideas to get you started:
+My professional experience spans enterprise
+applications in workforce training, operational
+auditing, emergency management, language assessment,
+and public-sector reporting.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Engineering Focus
 
-# Hi, I’m corrigentia 👋
+- Backend and full-stack .NET development
+- Software architecture and maintainability
+- SQL Server and application performance
+- Automated testing and production reliability
+- Application modernization
+- AI-assisted software engineering
 
-## 🚀 Tech Stack
+## Professional Technology Stack
 
-![Rider](https://img.shields.io/badge/Rider-000000?logo=Rider&logoColor=white&style=for-the-badge)
-![C#](https://img.shields.io/badge/C%23-239120?logo=c-sharp&logoColor=white&style=for-the-badge)
-![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white&style=for-the-badge)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge)
-![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white&style=for-the-badge)
-![pnpm](https://img.shields.io/badge/pnpm-F69220?logo=pnpm&logoColor=white&style=for-the-badge)
-![npm](https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=white&style=for-the-badge)
-![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?logo=azuredevops&logoColor=white&style=for-the-badge)
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?logo=visual-studio&logoColor=white&style=for-the-badge)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?logo=visualstudiocode&logoColor=white&style=for-the-badge)
-![WebStorm](https://img.shields.io/badge/WebStorm-000000?logo=WebStorm&logoColor=white&style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=for-the-badge)
-![Blazor WASM](https://img.shields.io/badge/Blazor%20WASM-512BD4?logo=blazor&logoColor=white&style=for-the-badge)
-![MAUI](https://img.shields.io/badge/MAUI-512BD4?logo=dotnet&logoColor=white&style=for-the-badge)
-![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white&style=for-the-badge)
+**Backend**
+C#, .NET, ASP.NET Core, Entity Framework Core
 
-## 🌱 Interests
+**Frontend**
+Angular, TypeScript, Blazor
 
-- Racket: [Racket](https://racket-lang.org/)
-- Lisp OS: [Mezzano](https://github.com/froggey/Mezzano)
-- Smalltalk: [Pharo](https://pharo.org/)
-- Haiku OS: [Haiku](https://www.haiku-os.org/)
-- Linux Mint: [Linux Mint](https://linuxmint.com/)
-- XFCE: [XFCE](https://xfce.org/)
-- DuckDuckGo: [DuckDuckGo](https://duckduckgo.com/)
-- ProtonMail: [ProtonMail](https://proton.me/mail)
-- Thunderbird: [Thunderbird](https://www.thunderbird.net/)
-- F-Droid: [F-Droid](https://f-droid.org/)
+**Mobile**
+.NET MAUI
 
-## 📊 GitHub Stats
+**Data**
+SQL Server, Azure SQL
 
-![corrigentia's GitHub stats](https://github-readme-stats.vercel.app/api?username=corrigentia&show_icons=true&theme=tokyonight)
-![corrigentia's Streak](https://github-readme-streak-stats.herokuapp.com/?user=corrigentia&theme=tokyonight)
-![corrigentia's Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=corrigentia&layout=compact&theme=tokyonight)
+**Cloud & DevOps**
+Microsoft Azure, Azure DevOps, Git, CI/CD
 
-## 🏆 GitHub Trophies
+**Architecture & Quality**
+DDD, CQRS, automated testing, performance analysis
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=corrigentia&theme=tokyonight)](https://github.com/ryo-ma/github-profile-trophy)
+## Selected Work
 
-## 🔗 Resources
+My professional work includes applications involving:
 
-- [Markdown Badges](https://github.com/Ileriayo/markdown-badges)
-- [Shields.io](https://shields.io/)
-- [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats)
-- [GitHub Streak Stats](https://github.com/DenverCoder1/github-readme-streak-stats)
-- [GitHub Profile Trophy](https://github.com/ryo-ma/github-profile-trophy)
-- [GitHub Metrics Widgets](https://github.com/lowlighter/metrics)
-- [Contrib.rocks (Contributors image)](https://contrib.rocks/)
-- [Racket](https://racket-lang.org/)
-- [Mezzano](https://github.com/froggey/Mezzano)
-- [Pharo](https://pharo.org/)
-- [Haiku](https://www.haiku-os.org/)
-- [Linux Mint](https://linuxmint.com/)
-- [XFCE](https://xfce.org/)
-- [DuckDuckGo](https://duckduckgo.com/)
-- [ProtonMail](https://proton.me/mail)
-- [Thunderbird](https://www.thunderbird.net/)
-- [F-Droid](https://f-droid.org/)
+- Workforce training and operational auditing
+- Emergency-procedure management
+- Language assessment and certification
+- Housing statistics and reporting
+- Public-sector business applications
+
+Most professional source code is maintained in
+private, employer-managed repositories.
+
+## Engineering Interests
+
+I'm particularly interested in understanding
+how software behaves in practice.
+
+I enjoy investigating difficult defects,
+improving performance, simplifying complex
+systems, and validating engineering decisions
+against observable evidence.
+
+I'm also exploring how AI coding agents can
+support professional software development
+without compromising correctness, security,
+or maintainability.
+
+## Beyond My Main Stack
+
+I enjoy studying programming languages and
+computing systems, particularly Scheme,
+Racket, Lisp, and Smalltalk.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/gottfried-ryan-costache/)
 
 Most of my professional development work takes place in private, employer-managed repositories. This GitHub profile contains selected personal projects, and technical experiments.
-
----
-*README generated by GitHub Copilot for corrigentia*
